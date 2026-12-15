@@ -10,6 +10,7 @@ build_index.py — Legal SkillHub 打标管线（T1：程序化 + 信号词；�
 输入：skills/、scratch/master-index.md（来源归因）、index/overrides.json（可选）
 输出：index/skills-index.json、index/files.json、index/review-queue.json、
       index/master-index.md、index/stats.md、docs/data/{skills,files,site-config}.json
+      已存在的 docs/data/aliases.json 同步剔除下架条目的跳转
 """
 import json, os, re, sys, hashlib, unicodedata
 from collections import Counter, defaultdict
@@ -20,6 +21,10 @@ INDEX = os.path.join(ROOT, "index")
 DOCS_DATA = os.path.join(ROOT, "docs", "data")
 MASTER = os.path.join(ROOT, "scratch", "master-index.md")
 OVERRIDES_PATH = os.path.join(INDEX, "overrides.json")
+ALIASES_PATH = os.path.join(DOCS_DATA, "aliases.json")
+
+# GitHub #2、#3 为同一条目的旧名和现名。禁止通过重新导入或别名恢复分发。
+WITHDRAWN_IDS = {"yaojian-copyright-evidence", "yaojian-copyright-registration-evidence"}
 
 SCHEMA_VERSION = "0.1"
 
@@ -201,7 +206,7 @@ def probe_structure(folder_path):
     info = {"files": [], "has_scripts": False, "has_references": False,
             "has_assets": False, "has_license": False, "n_scripts": 0, "n_refs": 0}
     for root, dirs, fs in os.walk(folder_path):
-        dirs[:] = [d for d in dirs if not d.startswith(".")]
+        dirs[:] = [d for d in dirs if not d.startswith(".") and d != "__pycache__"]
         for f in fs:
             if f.startswith("."):
                 continue
@@ -507,6 +512,16 @@ def build():
     src_map = load_source_map()
     overrides = load_overrides()
     folders = sorted(d for d in os.listdir(SKILLS) if os.path.isdir(os.path.join(SKILLS, d)) and not d.startswith("."))
+    if any(key.casefold() in WITHDRAWN_IDS for key in [*folders, *overrides]):
+        raise ValueError("检测到已下架的技能目录或覆盖记录，停止构建")
+    if os.path.isfile(ALIASES_PATH):
+        with open(ALIASES_PATH, encoding="utf-8") as f:
+            aliases = json.load(f)
+        active = {k: v for k, v in aliases.items()
+                  if k.casefold() not in WITHDRAWN_IDS and v.casefold() not in WITHDRAWN_IDS}
+        if active != aliases:
+            with open(ALIASES_PATH, "w", encoding="utf-8") as f:
+                json.dump(active, f, ensure_ascii=False, separators=(",", ":"))
     records, files_map, review_queue = [], {}, []
     parse_errors = []
 

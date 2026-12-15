@@ -62004,38 +62004,6 @@
    "human_review_required": true
   }
  },
- "yaojian-copyright-registration-evidence": {
-  "logic_summary": "爻鉴版权登记与区块链存证工具：封装爻鉴平台（api.fuyaoshuzhi.com）全流程——短信验证码登录（图像验证码由 AI 视觉识别、Token 缓存复用、用户无感知）、文件哈希计算、作品上传、订单提交（标题/分类自动决定、云仓托管需用户确认）、证书生成与订单查询，所有请求经 Python 脚本（urllib 无第三方依赖）执行，输出每件作品的官网证书链接（备案号），隐藏中间技术细节。",
-  "use_cases": {
-   "suitable": [
-    "作品版权登记与区块链存证",
-    "批量文件哈希上链与证据固化",
-    "侵权取证前的确权存证"
-   ],
-   "unsuitable": [
-    "替代版权行政机关的法定登记程序"
-   ]
-  },
-  "capabilities": {
-   "inputs": [
-    "evidence",
-    "image",
-    "batch"
-   ],
-   "outputs": [
-    "evidence-list"
-   ],
-   "automation_level": "L3"
-  },
-  "dependencies": [
-   "python3 运行时",
-   "需要爻鉴平台账号（手机号登录）"
-  ],
-  "risk": {
-   "level": "medium",
-   "human_review_required": true
-  }
- },
  "yc-saas-drafter": {
   "logic_summary": "以 Y Combinator 标准 SaaS 模板为起点起草定制客户协议：先读三份参考文件（15 组问题问卷/决策矩阵/补充条款库），按分支逻辑收集信息（提供默认值、未填字段标 [TBD]、汇总确认后才组装），从 YC 模板 docx 出发按序应用 18 项始终开启默认处理、12 项条件决策与变量替换（条款文本逐字取自补充语言库不即兴创作），产出无任何起草注释与占位符的干净 Customer Agreement 与面向律师的变更备忘录。",
   "use_cases": {

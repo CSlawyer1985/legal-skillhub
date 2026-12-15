@@ -367,7 +367,7 @@ def main() -> None:
     require(manifest.get("collection_total") == 95, "manifest collection_total must be 95")
     require(manifest.get("newly_added") == 58, "manifest newly_added must be 58")
     require(manifest.get("updated") == 1, "manifest updated must be 1")
-    require(manifest.get("index_total") == 2303, "manifest index_total must be 2303")
+    require(manifest.get("index_total") == 2302, "manifest index_total must be 2302")
     require(manifest.get("priority_authors") == ["龚家勇", "杨卫薪", "张天伦", "卢思琦"],
             "topic author priority must preserve the requested order")
     require(len(manifest_ids) == 95, "manifest must contain 95 author-attributed collection ids")
@@ -404,12 +404,14 @@ def main() -> None:
 
     records = json.loads(INDEX.read_text(encoding="utf-8"))
     indexed = {record["folder"] for record in records}
-    require(len(records) == 2303, f"expected 2303 indexed skills, got {len(records)}")
+    require(len(records) == 2302, f"expected 2302 indexed skills, got {len(records)}")
     require(set(manifest_ids) <= indexed, f"collection missing from index: {set(manifest_ids) - indexed}")
     excluded_examples = set(LEGAL_REASONING) | {"china-litigation-rehearsal", "refine-legal-chinese", "ipc-jurisdiction"}
     require(excluded_examples <= indexed, "topic exclusions must remain available in the SkillHub library")
     require(not (excluded_examples & set(manifest_ids)), "excluded author categories leaked into the topic")
     site_records = json.loads(SITE_SKILLS.read_text(encoding="utf-8"))
+    require(len(site_records) == 2302 and {r["id"] for r in site_records} == indexed,
+            "published catalog and full index must contain the same 2302 skills")
     require(all("author" in record for record in site_records), "site data must retain author attribution")
     for record in site_records:
         author = str(record.get("author") or "")
@@ -434,7 +436,7 @@ def main() -> None:
     require(home.index(new_href) < home.index(old_href), "new banner must appear above the camp banner")
     require(home.index(old_href) < home.index('<section class="browse">'),
             "event banners must remain above Browse Skills")
-    require("2303" in home, "homepage total was not updated to 2303")
+    require("<b>2302</b>" in home, "homepage total must be 2302")
     require("三路材料对照" not in home and "四层去重" not in home,
             "homepage banner must describe collection content, not ingestion process")
     require("style.css?v=2303-theme2" in home, "homepage must bust the cached banner palette")
@@ -444,6 +446,7 @@ def main() -> None:
         require(term not in home, "homepage exposes forbidden organizer label")
 
     page = PAGE.read_text(encoding="utf-8")
+    require("<strong>2302</strong><span>SkillHub 总量" in page, "topic must show the live library total")
     require('id="live-demos"' in page, "topic page missing prioritized stage section")
     require('id="yl-featured-grid"' in page, "topic page missing stage work container")
     require("三路对照" not in page and "四层去重" not in page,

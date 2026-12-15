@@ -1,6 +1,6 @@
 # Legal SkillHub 主索引（机器生成，禁手改）
 
-- 总数：**2303 个 Skill**
+- 总数：**2302 个 Skill**
 - 标签体系：`index/taxonomy.md` v0.1
 - 数据权威：`index/skills-index.json`（本文件由其渲染）
 
@@ -2294,18 +2294,17 @@
 | 2286 | `wx-mp-draft-publisher` | Publish Word (.docx) and Markdown (.md) documents to WeChat … | china | general | legal-analysis | zh-CN | mit |
 | 2287 | `xiaohongshu-law-content` | Xiaohongshu law education content creation with mandatory le… | china | contract-law | contract-work | zh-CN | undeclared |
 | 2288 | `xlsx` | Use this skill any time a spreadsheet file is the primary in… | general | general | legal-analysis | en | declared-only |
-| 2289 | `yaojian-copyright-registration-evidence` | 爻鉴版权保护与数据存证工具。当用户提到版权、确权、DCI、版权申请、版权登记、版权保护、数字版权、著作权、存证、微链存证… | china | ip | legal-analysis | zh-CN | undeclared |
-| 2290 | `yaoshitong-substance-catalog` | 药食同源物质（按照传统既是食品又是中药材的物质）官方四批共106种完整目录对照表。当用户需要查询、引用、核对待审食品/保… | china | general | compliance | zh-CN | mit |
-| 2291 | `yc-saas-drafter` | 以 Y Combinator 标准格式 SaaS 模板为起点起草定制客户协议。通过覆盖费用结构、数据处理、 机器学习权、… | china | contract-law | contract-work | zh-CN | mit |
-| 2292 | `yd-enterprise-info` | 元典企业信息查询技能（开放平台版 https://open.chineselaw.com）。 封装元典开放平台全部22个… | china | ip | legal-research | zh-CN | undeclared |
-| 2293 | `yidian-fayue` | 合同审查与起草一体化技能：强制优先调用本地合同模板与法规库，完成错字、用词、法律风险全维审查，输出审查报告与带修订痕迹的… | china | general | contract-work | zh-CN | undeclared |
-| 2294 | `yjkj-legal-contract-review-playbook` | 结构化英文合同审查工作流：按当事人、义务、风险分配、救济与谈判要点五大模块输出审查清单、问题清单与干系人摘要，适用于商事… | general | general | contract-work | en | undeclared |
-| 2295 | `yjkj-legal-due-diligence-checklist` | 生成英文法律尽调清单：覆盖公司档案、合同义务、用工/知产/合规、诉讼与监管检索计划及红旗问题摘要，用于交易、投资与供应商… | general | corporate | contract-work | en | undeclared |
-| 2296 | `yjkj-legal-regulatory-compliance-mapper` | 英文监管合规映射工具：梳理监管义务、控制措施、责任人、证据与复查节奏，输出合规义务地图与升级矩阵，用于合规体系建设与内审… | general | general | legal-analysis | en | undeclared |
-| 2297 | `yjkj-legal-settlement-evaluation-framework` | 英文和解方案评估框架：从责任敞口、证据强度、诉讼成本、非金钱条款、时机与不确定性六维比较诉讼与和解，输出评估矩阵与客户建… | general | general | legal-analysis | en | undeclared |
-| 2298 | `yuandian-law-search` | 元典法条与案例检索。本技能应在需要查询中国法律法规条文、检索相关案例、为法律分析提供数据支撑时使用。 | china | environmental | legal-research | zh-CN | mit |
-| 2299 | `yunlv-compliance-check` | Use when user needs to check import/export compliance requir… | china | intl-trade | compliance | zh-CN | mit-0 |
-| 2300 | `zeelin-patent-retriever` | Team ZeeLin’s production-grade patent evidence retrieval ski… | general | ip | legal-research | en | undeclared |
-| 2301 | `zfcc-delay-claim-arbitration-prep` | 仲裁准备专家。基于ICC仲裁最佳实践和ASCE法医分析标准，提供从证据收集、仲裁策略到证据呈现的全流程专业指导，支持Qu… | hk | contract-law | litigation | zh-CN | undeclared |
-| 2302 | `zhihe-legal-research` | 连接智合AI法律大模型平台进行法律研究。本技能应在用户需要进行法律问题研究、查找法律法规、检索类似案例、或获取法律研究报… | china | environmental | legal-analysis | zh-CN | mit |
-| 2303 | `zhilu-complaint-ops` | 智录·律师经验固化平台（通用框架）。一套做法（收进来→定规矩→存成家底），三种用法（工商投诉/法律咨询/合同审查），一个… | china | general | contract-work | zh-CN | undeclared |
+| 2289 | `yaoshitong-substance-catalog` | 药食同源物质（按照传统既是食品又是中药材的物质）官方四批共106种完整目录对照表。当用户需要查询、引用、核对待审食品/保… | china | general | compliance | zh-CN | mit |
+| 2290 | `yc-saas-drafter` | 以 Y Combinator 标准格式 SaaS 模板为起点起草定制客户协议。通过覆盖费用结构、数据处理、 机器学习权、… | china | contract-law | contract-work | zh-CN | mit |
+| 2291 | `yd-enterprise-info` | 元典企业信息查询技能（开放平台版 https://open.chineselaw.com）。 封装元典开放平台全部22个… | china | ip | legal-research | zh-CN | undeclared |
+| 2292 | `yidian-fayue` | 合同审查与起草一体化技能：强制优先调用本地合同模板与法规库，完成错字、用词、法律风险全维审查，输出审查报告与带修订痕迹的… | china | general | contract-work | zh-CN | undeclared |
+| 2293 | `yjkj-legal-contract-review-playbook` | 结构化英文合同审查工作流：按当事人、义务、风险分配、救济与谈判要点五大模块输出审查清单、问题清单与干系人摘要，适用于商事… | general | general | contract-work | en | undeclared |
+| 2294 | `yjkj-legal-due-diligence-checklist` | 生成英文法律尽调清单：覆盖公司档案、合同义务、用工/知产/合规、诉讼与监管检索计划及红旗问题摘要，用于交易、投资与供应商… | general | corporate | contract-work | en | undeclared |
+| 2295 | `yjkj-legal-regulatory-compliance-mapper` | 英文监管合规映射工具：梳理监管义务、控制措施、责任人、证据与复查节奏，输出合规义务地图与升级矩阵，用于合规体系建设与内审… | general | general | legal-analysis | en | undeclared |
+| 2296 | `yjkj-legal-settlement-evaluation-framework` | 英文和解方案评估框架：从责任敞口、证据强度、诉讼成本、非金钱条款、时机与不确定性六维比较诉讼与和解，输出评估矩阵与客户建… | general | general | legal-analysis | en | undeclared |
+| 2297 | `yuandian-law-search` | 元典法条与案例检索。本技能应在需要查询中国法律法规条文、检索相关案例、为法律分析提供数据支撑时使用。 | china | environmental | legal-research | zh-CN | mit |
+| 2298 | `yunlv-compliance-check` | Use when user needs to check import/export compliance requir… | china | intl-trade | compliance | zh-CN | mit-0 |
+| 2299 | `zeelin-patent-retriever` | Team ZeeLin’s production-grade patent evidence retrieval ski… | general | ip | legal-research | en | undeclared |
+| 2300 | `zfcc-delay-claim-arbitration-prep` | 仲裁准备专家。基于ICC仲裁最佳实践和ASCE法医分析标准，提供从证据收集、仲裁策略到证据呈现的全流程专业指导，支持Qu… | hk | contract-law | litigation | zh-CN | undeclared |
+| 2301 | `zhihe-legal-research` | 连接智合AI法律大模型平台进行法律研究。本技能应在用户需要进行法律问题研究、查找法律法规、检索类似案例、或获取法律研究报… | china | environmental | legal-analysis | zh-CN | mit |
+| 2302 | `zhilu-complaint-ops` | 智录·律师经验固化平台（通用框架）。一套做法（收进来→定规矩→存成家底），三种用法（工商投诉/法律咨询/合同审查），一个… | china | general | contract-work | zh-CN | undeclared |

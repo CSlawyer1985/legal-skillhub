@@ -1,11 +1,11 @@
 # Legal SkillHub 统计报告（机器生成）
 
-- 总数：2303
+- 总数：2302
 - 复核队列：1 条
 
 ## 法域分布
 
-- china: 1039
+- china: 1038
 - us: 655
 - general: 411
 - eu: 147
@@ -28,7 +28,7 @@
 - contract-law: 532
 - general: 527
 - litigation: 322
-- ip: 164
+- ip: 163
 - labor: 145
 - corporate: 116
 - tax: 98
@@ -60,7 +60,7 @@
 
 ## 任务分布（主任务）
 
-- legal-analysis: 788
+- legal-analysis: 787
 - contract-work: 768
 - litigation: 220
 - doc-reading: 172
@@ -75,13 +75,13 @@
 
 ## 语言分布
 
-- zh-CN: 1251
+- zh-CN: 1250
 - en: 1052
 
 ## 授权分布
 
 - apache-2.0: 935
-- undeclared: 899
+- undeclared: 898
 - mit: 205
 - agpl-3.0: 90
 - cc-by-nc-nd-4.0: 61
@@ -99,11 +99,11 @@
 - code-package: 217
 - hybrid: 195
 - knowledge-pack: 191
-- tool-wrapper: 114
+- tool-wrapper: 113
 - prompt-template: 14
 
 ## 置信度（法域）
 
-- medium: 1171
+- medium: 1170
 - low: 740
 - high: 392
